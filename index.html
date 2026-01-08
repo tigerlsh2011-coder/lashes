@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIM SEUNG HYUN | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --apple-gray: #86868b; --apple-black: #1d1d1f; --apple-bg: #ffffff; --apple-blue: #0071e3; }
+        body { font-family: 'Inter', 'Noto Sans KR', sans-serif; background-color: var(--apple-bg); color: var(--apple-black); line-height: 1.6; word-break: keep-all; }
+        .container-sm { max-width: 800px; margin: 0 auto; padding: 0 1.5rem; }
+        .content-block { text-align: left; margin-bottom: 4rem; width: 100%; }
+        .job-card { background: #fbfbfd; border-radius: 18px; padding: 2.5rem; margin-bottom: 1.5rem; border: 1px solid rgba(0,0,0,0.02); }
+        .job-meta { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.5rem; }
+        .job-title { font-size: 1.25rem; font-weight: 600; color: var(--apple-black); }
+        .job-date { font-size: 0.9rem; color: var(--apple-gray); font-weight: 500; }
+        .job-dept { font-size: 1rem; color: var(--apple-blue); font-weight: 500; margin-bottom: 1.2rem; display: block; }
+        .dot-list { list-style: none; padding: 0; }
+        .dot-list li { position: relative; padding-left: 1.2rem; margin-bottom: 0.4rem; font-size: 0.95rem; color: #424245; }
+        .dot-list li::before { content: "·"; position: absolute; left: 0; font-weight: bold; color: var(--apple-black); }
+        .skill-badge { background: #f5f5f7; padding: 0.6rem 1.2rem; border-radius: 12px; font-size: 0.85rem; font-weight: 500; color: #1d1d1f; border: 1px solid rgba(0,0,0,0.05); }
+        .sticky-footer { position: fixed; bottom: 0; width: 100%; background: rgba(255,255,255,0.85); backdrop-filter: blur(20px); border-top: 1px solid rgba(0,0,0,0.08); padding: 1.2rem 0; z-index: 100; }
+    </style>
+</head>
+<body class="antialiased pb-40">
+
+    <nav class="py-6 border-b border-gray-50 bg-white/80 sticky top-0 z-50 backdrop-blur-md">
+        <div class="container-sm flex justify-between items-center">
+            <span class="text-lg font-bold tracking-tighter">LIM SEUNG HYUN / 임승현</span>
+            <div class="flex gap-6 text-xs font-medium text-gray-400 uppercase tracking-widest">
+                <span>Experience</span>
+                <span>Advisory</span>
+                <span>Skills</span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-32 container-sm text-center">
+        <h1 class="text-5xl md:text-6xl font-bold tracking-tight mb-6">Expertise in <br>Platform & Community.</h1>
+        <p class="text-xl text-gray-500 font-normal">고객의 신뢰성으로 설계하는 커뮤니티 서버구축 </p>
+    </section>
+
+    <section class="container-sm mb-20">
+        <h2 class="text-3xl font-bold mb-10 text-center">Professional Experience</h2>
+        
+        <div class="job-card">
+            <div class="job-meta">
+                <span class="job-title text-xl">한국로블록스총연합협회</span>
+                <span class="job-date">2025.08 — Present</span>
+            </div>
+            <span class="job-dept">개발자 & 협회장 (Founder & Director)</span>
+            <div class="space-y-3 text-sm text-gray-600 leading-relaxed">
+                <p>· 국내 로블록스 개발자 생태계 활성화를 위한 협회 설립 및 전체 운영 총괄</p>
+                <p>· 저작권 침해(맵 무단 복제) 및 운영 정책 위반 모니터링 체계 구축</p>
+                <p>· 개발자 권익 증진 가이드라인 마련 및 신규 개발자 온보딩 지원 프로그램 기획</p>
+            </div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-meta">
+                <span class="job-title">ROK Marine Corps Headquarters</span>
+                <span class="job-date">2025.12 — Present</span>
+            </div>
+            <span class="job-dept">관리팀장 / 관리팀</span>
+            <ul class="dot-list text-gray-600">
+                <li>디스코드 서버 초기 구축 및 아키텍처 설계 전담</li>
+                <li>역할 및 권한 체계 설정 및 시스템화</li>
+                <li>관리팀 운영 총괄 및 서버 안정화 관리</li>
+            </ul>
+        </div>
+
+        <div class="job-card">
+            <div class="job-meta">
+                <span class="job-title">전북프로젝트 / JEJU</span>
+                <span class="job-date">2024.06 — Present</span>
+            </div>
+            <span class="job-dept">팀 리더 & 문의처리 총괄</span>
+            <p class="text-sm text-gray-600 leading-relaxed">
+                · 전주 메타버스 개발 추진 및 사업 운영 전반 총괄<br>
+                · 3,800명 규모 커뮤니티 문의 대응 및 운영 품질 개선 기여
+            </p>
+        </div>
+
+        <div class="job-card">
+            <div class="job-meta">
+                <span class="job-title">JEJU (3,800명 규모 커뮤니티)</span>
+                <span class="job-date">2024.06 — Present</span>
+            </div>
+            <span class="job-dept">문의처리담당 / 스태프</span>
+            <p class="text-sm text-gray-600 leading-relaxed">
+                · 대규모 커뮤니티의 온보딩 및 인증 절차 관리로 안정성 유지<br>
+                · 인게임 이슈 분석 및 Discord 문의 연계를 통한 서비스 개선 기여<br>
+                · 서버 질서 유지 및 운영 정책 준수 모니터링
+            </p>
+        </div>
+
+        <div class="job-card">
+            <div class="job-meta">
+                <span class="job-title">(주)루아스튜디오</span>
+                <span class="job-date">2024.07 — 2025.01</span>
+            </div>
+            <span class="job-dept">임원 / 상품관리과</span>
+            <div class="grid md:grid-cols-2 gap-6 mt-4">
+                <div>
+                    <p class="font-bold text-xs uppercase text-gray-400 mb-2">Customer Support</p>
+                    <ul class="dot-list text-xs text-gray-600">
+                        <li>Discord 기반 고객 문의 대응 및 이슈 해결</li>
+                        <li>고객 피드백 분석을 통한 내부 팀 공유</li>
+                        <li>커뮤니티 내 사용자 갈등 완화 및 소통 관리</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold text-xs uppercase text-gray-400 mb-2">Quality Assurance</p>
+                    <ul class="dot-list text-xs text-gray-600">
+                        <li>출시 전 제품 안정성 및 완성도 검증</li>
+                        <li>품질 데이터 기록 및 개선 방향 제안</li>
+                        <li>작업 효율 및 제품 신뢰도 향상 기여</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-sm mb-20 pt-10 border-t border-gray-100">
+        <h2 class="text-3xl font-bold mb-10 text-center">Advisory & Governance</h2>
+        <div class="grid gap-6">
+            <div class="job-card">
+                <h3 class="text-lg font-bold mb-4">개발 자문 및 이슈 조정</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    · 프로젝트 기획 단계에서 콘텐츠 구조, 시스템 구성, 사용자 경험(UX) 요소 검토 및 개발 방향성 제시<br>
+                    · 사용자 이슈를 분석하여 운영진 및 개발팀 간의 협력 및 문제 조정 역할 수행<br>
+                    · 메타버스/게임 콘텐츠 개발 단계부터 실행 단계까지의 품질 점검 및 최적화 자문
+                </p>
+            </div>
+            <div class="job-card">
+                <h3 class="text-lg font-bold mb-4">운영 정책 및 권익 보호</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    · 커뮤니티 갈등 조정 및 저작권 피해 방지 가이드라인 수립 자문<br>
+                    · 운영 절차 문서화 및 시스템화를 통해 안정적인 조직 운영 체계 마련 지원<br>
+                    · 커뮤니티 구성원 간의 의사소통 조율 및 행정 보고 체계 정립
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-sm mb-40 text-center">
+        <h2 class="text-3xl font-bold mb-10">Expertise Skills</h2>
+        <div class="flex flex-wrap justify-center gap-3">
+            <span class="skill-badge">Roblox Studio</span>
+            <span class="skill-badge">Discord Architecture</span>
+            <span class="skill-badge">Project Management</span>
+            <span class="skill-badge">Server Governance</span>
+            <span class="skill-badge">Content Planning</span>
+            <span class="skill-badge">UX System Design</span>
+            <span class="skill-badge">QA & Data Analysis</span>
+            <span class="skill-badge">Community Administration</span>
+        </div>
+    </section>
+
+    <footer class="sticky-footer">
+        <div class="container-sm text-center">
+            <p class="text-[10px] text-gray-400 tracking-[0.4em] font-medium uppercase">
+                Copyright © 2026 <span class="text-black font-extrabold text-sm ml-1 uppercase">Lim Seung Hyun</span>. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
